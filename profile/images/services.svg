@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 508" width="980" height="508">
+  <title>junis works in four areas on the Microsoft Cloud: AI, Cloud, Identity and Security, each shown as a card with its main topics.</title>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .kick { font-size: 13px; font-weight: 600; fill: #5F646A; }
+    .h { font-size: 18px; font-weight: 600; fill: #0A1630; }
+    .s { font-size: 13px; fill: #6B7075; }
+    .p { font-size: 13.5px; fill: #0A1630; }
+    .take { font-size: 13px; fill: #1A1A1A; }
+  </style>
+  <rect x="0.5" y="0.5" width="979" height="507" rx="16" fill="#F0F2F7" stroke="#C9CDD6"/>
+  <g fill="none" stroke="#6B7075" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(24,19)">
+    <rect x="1" y="1" width="8" height="8" rx="2"/><rect x="11" y="1" width="8" height="8" rx="2"/><rect x="1" y="11" width="8" height="8" rx="2"/><rect x="11" y="11" width="8" height="8" rx="2"/>
+  </g>
+  <text x="52" y="33" class="kick">What we do: four focus areas on the Microsoft Cloud</text>
+  <!-- AI -->
+  <rect x="24" y="56" width="458" height="190" rx="12" fill="#FFFFFF" stroke="#C9CDD6"/>
+  <g fill="none" stroke="#2F56A7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(44,78)"><path d="M12 2 L14.2 9.8 L22 12 L14.2 14.2 L12 22 L9.8 14.2 L2 12 L9.8 9.8 Z"/></g>
+  <text x="80" y="96" class="h">AI</text>
+  <text x="44" y="124" class="s">Application development and AI on the Microsoft Cloud</text>
+  <path d="M44 140 H462" stroke="#E4E7EE"/>
+  <rect x="44" y="152" width="150" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="119" y="173" class="p" text-anchor="middle">Process discovery</text>
+  <rect x="204" y="152" width="247" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="327.5" y="173" class="p" text-anchor="middle">AI chat with Microsoft Foundry</text>
+  <rect x="44" y="194" width="202" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="145" y="215" class="p" text-anchor="middle">Document data extraction</text>
+  <rect x="256" y="194" width="158" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="335" y="215" class="p" text-anchor="middle">System integration</text>
+  <!-- Cloud -->
+  <rect x="498" y="56" width="458" height="190" rx="12" fill="#FFFFFF" stroke="#C9CDD6"/>
+  <g fill="none" stroke="#2F56A7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(518,78)"><path d="M6.5 19 H17.5 A4.5 4.5 0 0 0 17.9 10.03 A6.5 6.5 0 0 0 5.4 11.6 A3.75 3.75 0 0 0 6.5 19 Z"/></g>
+  <text x="554" y="96" class="h">Cloud</text>
+  <text x="518" y="124" class="s">Landing zones and migration with Microsoft Azure</text>
+  <path d="M518 140 H936" stroke="#E4E7EE"/>
+  <rect x="518" y="152" width="128" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="582" y="173" class="p" text-anchor="middle">Policy as Code</text>
+  <rect x="656" y="152" width="187" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="749.5" y="173" class="p" text-anchor="middle">Infrastructure as Code</text>
+  <rect x="518" y="194" width="172" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="604" y="215" class="p" text-anchor="middle">Subscription vending</text>
+  <rect x="700" y="194" width="217" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="808.5" y="215" class="p" text-anchor="middle">Lift and shift, replatform</text>
+  <!-- Identity -->
+  <rect x="24" y="262" width="458" height="190" rx="12" fill="#FFFFFF" stroke="#C9CDD6"/>
+  <g fill="none" stroke="#2F56A7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(44,284)"><circle cx="12" cy="8" r="4"/><path d="M4 21 A8 8 0 0 1 20 21"/></g>
+  <text x="80" y="302" class="h">Identity</text>
+  <text x="44" y="330" class="s">Identity and access management with Microsoft Entra ID</text>
+  <path d="M44 346 H462" stroke="#E4E7EE"/>
+  <rect x="44" y="358" width="217" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="152.5" y="379" class="p" text-anchor="middle">Conditional Access as Code</text>
+  <rect x="271" y="358" width="83" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="312.5" y="379" class="p" text-anchor="middle">Passkeys</text>
+  <rect x="44" y="400" width="247" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="167.5" y="421" class="p" text-anchor="middle">Privileged Identity Management</text>
+  <rect x="301" y="400" width="135" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="368.5" y="421" class="p" text-anchor="middle">Drift detection</text>
+  <!-- Security -->
+  <rect x="498" y="262" width="458" height="190" rx="12" fill="#FFFFFF" stroke="#C9CDD6"/>
+  <g fill="none" stroke="#2F56A7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(518,284)"><path d="M12 2 L20 5 V11 C20 16 16.5 19.5 12 22 C7.5 19.5 4 16 4 11 V5 Z"/><path d="M8.5 12 L11 14.5 L15.5 9.5"/></g>
+  <text x="554" y="302" class="h">Security</text>
+  <text x="518" y="330" class="s">SIEM and XDR with Microsoft Sentinel and Defender</text>
+  <path d="M518 346 H936" stroke="#E4E7EE"/>
+  <rect x="518" y="358" width="254" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="645" y="379" class="p" text-anchor="middle">Hybrid server EDR via Azure Arc</text>
+  <rect x="782" y="358" width="128" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="846" y="379" class="p" text-anchor="middle">SIEM migration</text>
+  <rect x="518" y="400" width="247" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="641.5" y="421" class="p" text-anchor="middle">Detection engineering with KQL</text>
+  <rect x="775" y="400" width="128" height="32" rx="16" fill="#EAEEF6" stroke="#CBD5E9"/><text x="839" y="421" class="p" text-anchor="middle">SOC enablement</text>
+  <text x="490" y="486" class="take" text-anchor="middle">From strategy to running systems, then handed over to your team.</text>
+</svg>
