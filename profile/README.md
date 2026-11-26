@@ -22,7 +22,7 @@
 
 junis is a Microsoft Cloud consultancy for central IT and business units in banking and financial services, insurance, energy and utilities, and manufacturing.
 
-What we recommend, we also build: hands-on, in your environment. If a project isn't worth it or we're not the right fit, we tell you. When we're done, we hand over to your team so it can carry on independently.
+What we recommend, we also build: hands-on, in your environment. When we're done, we hand over to your team so it can carry on independently.
 
 ## What we do
 
